@@ -1,0 +1,63 @@
+/* JavaScript was mistakenly placed in this CSS file. Move the script to a .js file
+   (e.g., script.js) and include it from your HTML. The original JS is kept here
+   as a comment for reference.
+
+function insertToDisplay(data){
+    document.querySelector('#display').value += data
+}
+
+function clean(){
+    document.querySelector('#display').value = ''
+}
+
+function back(){
+    const display = document.querySelector('#display')
+    display.value = display.value.slice(0, -1)
+}
+
+function result(){
+    const display = document.querySelector('#display')
+    try{
+        display.value = eval(display.value)
+    } catch{
+        display.value = 'Error'
+    }
+}
+*/
+
+/* Basic CSS for the calculator UI */
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #f3f3f3;
+}
+.calculator{
+  background: #fff;
+  padding: 16px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+#display{
+  width: 240px;
+  height: 40px;
+  font-size: 18px;
+  padding: 6px 8px;
+  margin-bottom: 8px;
+}
+.keys{
+  display: grid;
+  grid-template-columns: repeat(4, 60px);
+  gap: 8px;
+}
+.key{
+  height: 40px;
+  background: #e6e6e6;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.key.operator{ background: #ffb74d; }
+.key.equal{ background: #4caf50; color: #fff; }
